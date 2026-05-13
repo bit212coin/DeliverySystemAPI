@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../ClassLibrary1/DeliveryBusinessLayer.csproj" />
+  <Project Path="../DeliveryDataAccsessLayer/DeliveryDataAccsessLayer.csproj" />
+  <Project Path="DeliverySystemAPI.csproj" />
+</Solution>
